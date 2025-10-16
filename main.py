@@ -8,6 +8,8 @@ from mod_inventario import mostrar_inventario_bajo
 from mod_ventas import realizar_venta
 
 
+import utils.transport
+import utils.session
 # --- Datos centralizados del sistema ---
 productos = ["Paracetamol", "Ibuprofeno", "Amoxicilina"]
 precios = [2.5, 3.0, 5.5]
